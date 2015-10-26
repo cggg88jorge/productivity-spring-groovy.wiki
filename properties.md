@@ -1,3 +1,3 @@
 Welcome to the productivity-spring-groovy wiki!
 
-> http://jsonplaceholder.typicode.com
+`url.api = "http://jsonplaceholder.typicode.com"`
